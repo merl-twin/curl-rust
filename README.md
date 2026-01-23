@@ -1,10 +1,10 @@
 # Motivation
 
-This crate is the fork of th curl crate.
+This crate is the fork of the curl crate.
 
-I don't like the idea of forking curl crate, but have to.
+I don't like the idea of forking the curl crate, but have to.
 
-First of all, if version of your openssl is 3.x or higher, please, use original crate curl.
+First of all, if the version of your openssl is 3.x or higher, please, use the original crate curl.
 
 This crate is only for those who want to build curl v0.4 with openssl-1.x. 
 
