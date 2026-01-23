@@ -1,5 +1,5 @@
 [package]
-name = "curl"
+name = "curl-openssl-1"
 version = "0.4.49"
 authors = ["Alex Crichton <alex@alexcrichton.com>"]
 license = "MIT"

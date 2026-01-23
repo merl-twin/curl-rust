@@ -1,3 +1,34 @@
+# Motivation
+
+This crate is the fork of th curl crate.
+
+I don't like the idea of forking curl crate, but have to.
+
+First of all, if version of your openssl is 3.x or higher, please, use original crate curl.
+
+This crate is only for those who want to build curl v0.4 with openssl-1.x. 
+
+Motivation:
+
+Curl 8.18 release raises the minimum OpenSSL version to 3.0.0.
+
+Before the curl release: crate curl v0.4.49, curl-sys v0.4.84+curl-8.17.0 
+
+After the release: crate curl v0.4.49, curl-sys v0.4.85+curl-8.18.0
+
+**Problem**: crate curl 0.4.49 become broken for the systems with openssl-v1.x.
+
+The only way to fix build is manually patch Cargo.lock - downgrade curl-sys to 0.4.84+curl-8.17.0 (and then repeat this operation after each cargo update).
+But it is not always possible.
+
+This crate forks curl v0.4.49 with curl-sys v0.4.84+curl-8.17.0 - last stable version for openssl-1.x.
+
+There won't be new versions of this crate.
+
+If you want curl >= 8.18 or have openssl >= 3.x, please use the original crate.
+
+Original crate: https://crates.io/crates/curl
+
 # curl-rust
 
 [libcurl] bindings for Rust
