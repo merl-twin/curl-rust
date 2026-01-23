@@ -1,6 +1,6 @@
 [package]
 name = "curl-sys-openssl-1"
-version = "0.4.84+curl-8.17.0-1"
+version = "0.4.184+curl-8.17.0"
 authors = ["Alex Crichton <alex@alexcrichton.com>"]
 links = "curl-openssl-1"
 build = "build.rs"
